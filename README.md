@@ -1,6 +1,7 @@
 # CO2RR Database
 
-This repository contains a Quarto data page for CO2 reduction reaction (CO2RR) experiment data. 
+This repository contains a Quarto data page for CO2 reduction reaction (CO2RR) experiment data. The [original version](https://github.com/fengwangli/co2rr_database) was developed for a specific article and is no longer maintained. This repository aims to use AI to extract data from research papers and will be continuously updated over the long term.
+ 
 
 ## Pages
 
@@ -10,6 +11,7 @@ This repository contains a Quarto data page for CO2 reduction reaction (CO2RR) e
   year, stability, potential type, marker size, and y-axis variable.
 - `source.qmd`: source/reference-oriented scatter plot by year, with color
   mapping and click-to-copy reference support.
+- `data.qmd`: the page link to our Hugging Face database
 
 ## Local Rendering
 
